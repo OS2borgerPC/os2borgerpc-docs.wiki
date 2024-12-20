@@ -24,9 +24,11 @@ Via samtaler med repræsentanter for de forskellige grupper kan vi afdække, hva
 * Udviklingsleverandører
 * Driftsleverandører
 
-### Koordinationsgruppemedlemmer
+### Lokale udviklere (anvendere, der udvikler scripts eller andre add-ons til OS2BorgerPC)
 
-### Lokale udvikling (community medlemmer der udvikler scripts eller andre add-ons til OS2BorgerPC)
+### OS2BorgerPC Koordinationsgruppen
+
+### OS2 fællesskabet
 
 
 
