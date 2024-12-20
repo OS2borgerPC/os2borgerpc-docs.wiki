@@ -8,7 +8,7 @@ Via samtaler med repræsentanter for de forskellige grupper kan vi afdække, hva
 ## Interessenter
 
 
-### [[Anvenderkommuner, hostet hos en drifts-leverandør|anvenderkommuner_hostet]] 
+### [[Anvenderkommuner, hostet hos en drifts-leverandør|Anvenderkommuner-hostet-hos-en-drifts‐leverandør]] 
 * Lokale systemadministratorer (dem der installerer og administrerer BorgerPCer)
 * Ledelsen (dem der indgår aftalen med leverandøren)
 ### [[Anvenderkommuner, der har hjemtaget driften|anvenderkommuner_hjemtaget]] 
