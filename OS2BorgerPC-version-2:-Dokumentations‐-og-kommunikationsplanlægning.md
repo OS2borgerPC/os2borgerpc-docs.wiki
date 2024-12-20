@@ -7,28 +7,28 @@ Via samtaler med repræsentanter for de forskellige grupper kan vi afdække, hva
 
 ## Interessenter
 
-### Anvenderkommuner
-##### Kommuner, hostet hos en drifts-leverandør
+
+### [[Anvenderkommuner, hostet hos en drifts-leverandør|anvenderkommuner_hostet]] 
 * Lokale systemadministratorer (dem der installerer og administrerer BorgerPCer)
 * Ledelsen (dem der indgår aftalen med leverandøren)
-##### Kommuner, der hoster selv
+### [[Anvenderkommuner, der har hjemtaget driften|anvenderkommuner_hjemtaget]] 
 * Lokale systemadministratorer (dem der installerer og administrerer BorgerPCer)
 * Ledelsen (dem der beslutter at hjemtage systemet)
 * IT-drift (dem der drifter os2borgerpc-admin-site)
 
-### Interesserede kommuner
+### [[Interesserede kommuner|interesserede_kommuner]] 
 * Digitaliseringskonsulent (udbud/tilbudsindhentning)
 * Lokale systemadministratorer (dem der varetager deres eksisterende publikums pc løsning)
 
-### Leverandører
+### [[Leverandører|leverandoerer]] 
 * Udviklingsleverandører
 * Driftsleverandører
 
-### Lokale udviklere (anvendere, der udvikler scripts eller andre add-ons til OS2BorgerPC)
+### [[Lokale udviklere|lokale_udviklere]] (anvendere, der udvikler scripts eller andre add-ons til OS2BorgerPC)
 
-### OS2BorgerPC Koordinationsgruppen
+### [[OS2BorgerPC Koordinationsgruppen|koordinationsgruppen]] 
 
-### OS2 fællesskabet
+### [[OS2 fællesskabet|os2]] 
 
 
 
