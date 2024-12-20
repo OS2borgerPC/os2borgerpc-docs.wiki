@@ -6,3 +6,6 @@ Der er flere interessent grupper med forskellige informationsbehov.
 Via samtaler med repræsentanter for de forskellige grupper kan vi afdække, hvad der skal dokumenteres, og hvordan vi bedst kommunikerer med dem.
 
 ## Interessenter
+
+### Kommuner hostet hos en drifts-leverandør (den 
+### Kommuner der hoster selv
