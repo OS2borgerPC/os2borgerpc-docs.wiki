@@ -17,7 +17,7 @@ Via samtaler med repræsentanter for de forskellige grupper kan vi afdække, hva
 * IT-drift (dem der drifter os2borgerpc-admin-site)
 
 ### Interesserede kommuner
-#### Digitaliseringskonsulent (dem der varetager udbud/tilbudsindhentning)
-#### Teknikere, der arbejder med borgerpc-løsninger
+* Digitaliseringskonsulent ( udbud/tilbudsindhentning)
+* Tekniker/anvenderrepræsentant med interesse i borgerpc-løsninger
 
 
