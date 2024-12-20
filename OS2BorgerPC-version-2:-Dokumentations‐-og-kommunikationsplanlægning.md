@@ -8,10 +8,10 @@ Via samtaler med repræsentanter for de forskellige grupper kan vi afdække, hva
 ## Interessenter
 
 ### Anvenderkommuner
-#### Kommuner, hostet hos en drifts-leverandør
+##### Kommuner, hostet hos en drifts-leverandør
 * Lokale OS2BorgerPC systemadministratorer
 * Ledelsen (dem der indgår aftalen med leverandøren)
-#### Kommuner, der hoster selv
+##### Kommuner, der hoster selv
 * Lokale OS2BorgerPC systemadministratorer
 * Ledelsen (dem der beslutter at hjemtage systemet)
 * IT-drift (dem der drifter os2borgerpc-admin-site)
@@ -19,6 +19,14 @@ Via samtaler med repræsentanter for de forskellige grupper kan vi afdække, hva
 ### Interesserede kommuner
 * Digitaliseringskonsulent ( udbud/tilbudsindhentning)
 * Tekniker/anvenderrepræsentant med interesse i borgerpc-løsninger
+
+### Leverandører
+* Udviklingsleverandører
+* Driftsleverandører
+
+### Koordinationsgruppemedlemmer
+
+### Lokal udvikling (community)
 
 
 
