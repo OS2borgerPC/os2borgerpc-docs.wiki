@@ -1,3 +1,5 @@
+# OS2BorgerPC version 2: Dokumentations‐ og kommunikationsplanlægning
+
 I OS2BorgerPC version 2 skal koordinationsgruppen spille en større rolle i forhold til projektets dokumentation og kommunikation.
 
 For at komme godt fra start med kommunikation og dokumentationen, skal vi have skabt et overblik over, hvad der er er brug for.
